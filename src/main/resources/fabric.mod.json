@@ -1,0 +1,40 @@
+{
+	"schemaVersion": 1,
+	"id": "shorthand",
+	"version": "${version}",
+	"name": "Shorthand",
+	"description": "A simple mod for setting chat and command aliases.",
+	"authors": [
+		"Adam Mawji"
+	],
+	"contact": {
+		"homepage": "https://madafue.github.io",
+		"sources": "https://github.com/madafue/Shorthand"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/shorthand/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.madafue.Shorthand"
+		],
+		"client": [
+			"com.madafue.ShorthandClient"
+		],
+		"fabric-datagen": [
+			"com.madafue.ShorthandDataGenerator"
+		]
+	},
+	"mixins": [
+		"shorthand.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.21.10",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
